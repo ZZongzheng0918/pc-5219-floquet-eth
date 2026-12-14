@@ -1,0 +1,5 @@
+full-ring Pauli projection 2 sites 225 entries PASS
+full-ring Pauli projection 4 sites 4356 entries PASS
+full-ring Pauli projection 6 sites 23409 entries PASS
+pair geometry N=14..64 20163 PASS
+inverse rotation and reflection PASS

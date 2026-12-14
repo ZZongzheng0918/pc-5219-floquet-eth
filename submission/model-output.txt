@@ -1,0 +1,9 @@
+PASS permutations and phases through 3 cells (all basis inputs)
+n=11 p=13 d=2 w=3 shift distances=6,4
+n=16 p=19 d=2 w=7 shift distances=9,7
+n=32 p=37 d=2 w=10 shift distances=17,14
+n=64 p=67 d=2 w=29 shift distances=37,34
+n=128 p=139 d=2 w=42 shift distances=74,63
+n=257 p=271 d=3 w=28 shift distances=153,144
+n=512 p=523 d=2 w=60 shift distances=308,302
+n=1024 p=1033 d=5 w=195 shift distances=644,624

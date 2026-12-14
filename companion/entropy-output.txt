@@ -1,0 +1,3 @@
+sites 4 edges 6 triangle PASS entropy checks PASS
+sites 6 edges 15 triangle PASS entropy checks PASS
+sites 8 edges 28 triangle PASS entropy checks PASS

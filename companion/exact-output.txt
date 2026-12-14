@@ -1,0 +1,11 @@
+r=1 gamma^2 upper in units 1e-10: 588235295
+r=2 gamma^2 upper in units 1e-10: 588235295
+r=3 gamma^2 upper in units 1e-10: 8559134859
+r=4 gamma^2 upper in units 1e-10: 8559134859
+r=5 gamma^2 upper in units 1e-10: 9765870838
+r=6 gamma^2 upper in units 1e-10: 9765870838
+r=7 gamma^2 upper in units 1e-10: 9999325598
+r=8 gamma^2 upper in units 1e-10: 9999325598
+body 1 steps [(1, 1)] F upper 1e-10 588235295 T 6 sufficient sites 20
+body 2 steps [(1, 1), (3, 11)] F upper 1e-10 2394280271 T 54 sufficient sites 326
+body 3 final r 37 L2 16 sufficient for all even N >= 10^440

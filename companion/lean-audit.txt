@@ -1,0 +1,10 @@
+Lean (version 4.35.0, x86_64-unknown-linux-gnu, commit eb6cafb7290e8bd5f2937522d8d804f58f02bafc, Release)
+a4bf969bc033404237a44ac34933391daadce68ffb5949877692329c899b0588  Decode.lean
+'PC5219.Decode.injective' depends on axioms: [propext, Classical.choice, Quot.sound]
+bf4441c76c1f930950de0a44705b9c01ae428089afecd29ee23c061039a93111  Transfer.lean
+'PC5219.Decode.distinguish' depends on axioms: [propext, Classical.choice, Quot.sound]
+8cdb21e0b9ac924668413a8c202c276d98e05df3ee5e0d9a441ff5d5a09ec853  Gram.lean
+'PC5219.Decode.overlap' depends on axioms: [propext, Classical.choice, Quot.sound]
+0c26b7f47bc2b10d004e3cd2e86eb1a8b9aa372800bc441c41bff5bd9310e1f9  Sparse.lean
+'PC5219.Sparse.iterate' depends on axioms: [propext, Classical.choice, Quot.sound]
+'PC5219.Sparse.packing' depends on axioms: [propext, Classical.choice, Quot.sound]

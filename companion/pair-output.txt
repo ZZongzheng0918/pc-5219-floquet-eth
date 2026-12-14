@@ -1,0 +1,6 @@
+sites 2 columns 15 rank 12 nullity 3
+sites 4 columns 66 rank 66 nullity 0
+sites 6 columns 153 rank 153 nullity 0
+sites 8 columns 276 rank 276 nullity 0
+sites 10 columns 435 rank 435 nullity 0
+sites 12 columns 630 rank 630 nullity 0

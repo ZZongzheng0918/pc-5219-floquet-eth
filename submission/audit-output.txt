@@ -1,0 +1,5 @@
+PASS endpoints n=3..12: 69582 cases, 61912 positive isolation, 21728 cancelled edges
+11 7 121 67 49 121 1.0000000 C (2, [(0, 1, 1)], [], [])
+PASS no-reduction scan n=11 tested=1022208 exact maxima={'T': 7, 'C': 121, 'TT': 67, 'CT': 49, 'CC': 121}
+12 9 144 63 57 144 1.0000000 C (1, [(0, 1, 1)], [], [])
+PASS no-reduction scan n=12 tested=1451520 exact maxima={'T': 9, 'C': 144, 'TT': 63, 'CT': 57, 'CC': 144}

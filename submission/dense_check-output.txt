@@ -1,0 +1,5 @@
+n=3 seed tapes=012,102 max_rank=9 block_tests=51 winding_exclusions=42 max_error<1e-11
+n=4 seed tapes=0012,2101 max_rank=27 block_tests=51 winding_exclusions=24 max_error<1e-11
+n=4 seed tapes=1000,0001 max_rank=81 block_tests=17 winding_exclusions=0 max_error<1e-11
+n=5 seed tapes=12102,11002 max_rank=81 block_tests=51 winding_exclusions=39 max_error<1e-11
+PASS full-space counterexample: |000...> fixed, one-site Z expectation 1

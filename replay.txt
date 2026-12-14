@@ -1,0 +1,11 @@
+replay PASS submission model
+replay PASS submission sectors
+replay PASS submission dense_check
+replay PASS submission probe_scan
+replay PASS submission audit
+replay PASS companion strip
+replay PASS companion exact
+replay PASS companion pair
+replay PASS companion checks
+replay PASS companion entropy
+Lean source hashes match the recorded audit. No recompilation in this script.
